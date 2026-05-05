@@ -1,3 +1,4 @@
+import json
 from pathlib import Path
 from threading import Lock
 
@@ -62,10 +63,10 @@ class RagService:
                     model=self.settings.chat_model,
                     base_url=self.settings.ollama_base_url,
                     temperature=0,
+                    keep_alive=self.settings.ollama_keep_alive,
+                    num_ctx=self.settings.ollama_num_ctx,
+                    num_predict=self.settings.ollama_num_predict,
                 )
-
-                documents = self._load_documents(self.settings.data_dir)
-                chunks = self._split_documents(documents)
 
                 self._vector_store = Chroma(
                     collection_name=self.settings.chroma_collection,
@@ -74,9 +75,19 @@ class RagService:
                     client_settings=ChromaSettings(anonymized_telemetry=False),
                 )
 
+                manifest = self._data_manifest(self.settings.data_dir)
+                if self._index_is_current(manifest):
+                    self._ready = True
+                    self._last_error = None
+                    return
+
+                documents = self._load_documents(self.settings.data_dir)
+                chunks = self._split_documents(documents)
+
                 if chunks:
                     self._vector_store.reset_collection()
                     self._vector_store.add_documents(chunks)
+                    self._write_manifest(manifest)
 
                 self._ready = True
                 self._last_error = None
@@ -125,6 +136,45 @@ class RagService:
         )
         return splitter.split_documents(documents)
 
+    def _data_manifest(self, data_dir: Path) -> dict[str, object]:
+        files = []
+        for path in sorted(data_dir.glob("*.txt")):
+            stat = path.stat()
+            files.append(
+                {
+                    "name": path.name,
+                    "size": stat.st_size,
+                    "mtime_ns": stat.st_mtime_ns,
+                }
+            )
+        return {
+            "collection": self.settings.chroma_collection,
+            "chunk_size": self.settings.chunk_size,
+            "chunk_overlap": self.settings.chunk_overlap,
+            "files": files,
+        }
+
+    def _manifest_path(self) -> Path:
+        return self.settings.chroma_dir / "index_manifest.json"
+
+    def _index_is_current(self, manifest: dict[str, object]) -> bool:
+        if self._vector_store is None or not self._manifest_path().exists():
+            return False
+
+        try:
+            saved_manifest = json.loads(self._manifest_path().read_text(encoding="utf-8"))
+            indexed_count = self._vector_store._collection.count()
+        except Exception:
+            return False
+
+        return saved_manifest == manifest and indexed_count > 0
+
+    def _write_manifest(self, manifest: dict[str, object]) -> None:
+        self._manifest_path().write_text(
+            json.dumps(manifest, indent=2, sort_keys=True),
+            encoding="utf-8",
+        )
+
     def _retrieve_context(self, question: str) -> str:
         if self._vector_store is None:
             return ""
@@ -142,9 +192,14 @@ class RagService:
             return ""
 
         context_blocks = []
+        total_chars = 0
         for index, doc in enumerate(relevant_docs, start=1):
             source = doc.metadata.get("source", "unknown")
-            context_blocks.append(f"[{index}] Source: {source}\n{doc.page_content}")
+            block = f"[{index}] Source: {source}\n{doc.page_content}"
+            if total_chars + len(block) > self.settings.max_context_chars:
+                break
+            context_blocks.append(block)
+            total_chars += len(block)
         return "\n\n".join(context_blocks)
 
     def _format_history(self, history: list[ChatMessage]) -> list[HumanMessage | AIMessage]:

@@ -94,7 +94,32 @@ and stores the chunks in ChromaDB. The included demo data separates general
 sample information, FAQs, pricing, and product details so you can test
 multi-document retrieval.
 
+The app stores an index manifest in the Chroma volume. If the `.txt` files and
+chunking settings have not changed, restarts reuse the existing Chroma index
+instead of re-embedding every document.
+
 For this MVP, only `.txt` files are supported.
+
+## Performance Notes
+
+Local Ollama responses depend heavily on your machine, model size, and whether
+the model is already loaded. This MVP keeps the Ollama model warm for 10 minutes,
+limits generated answers to 512 tokens, retrieves 4 chunks by default, and caps
+the context sent to the model.
+
+Useful tuning options in `.env.example`:
+
+```text
+RETRIEVAL_K=4
+MAX_CONTEXT_CHARS=3500
+OLLAMA_KEEP_ALIVE=10m
+OLLAMA_NUM_CTX=4096
+OLLAMA_NUM_PREDICT=512
+```
+
+For faster but less detailed answers, lower `RETRIEVAL_K`,
+`MAX_CONTEXT_CHARS`, or `OLLAMA_NUM_PREDICT`. The first answer after starting
+Ollama can still be slower while the model loads into memory.
 
 ## Chat History
 

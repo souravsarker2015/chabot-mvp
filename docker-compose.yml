@@ -10,7 +10,11 @@ services:
       OLLAMA_BASE_URL: http://ollama:11434
       DATA_DIR: /app/data
       CHROMA_DIR: /app/chroma_db
-      RETRIEVAL_K: "6"
+      RETRIEVAL_K: "4"
+      MAX_CONTEXT_CHARS: "3500"
+      OLLAMA_KEEP_ALIVE: 10m
+      OLLAMA_NUM_CTX: "4096"
+      OLLAMA_NUM_PREDICT: "512"
       ANONYMIZED_TELEMETRY: "False"
     volumes:
       - ./data:/app/data:ro

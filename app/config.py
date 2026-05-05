@@ -18,9 +18,13 @@ class Settings(BaseSettings):
 
     chunk_size: int = 800
     chunk_overlap: int = 120
-    retrieval_k: int = 6
+    retrieval_k: int = 4
     min_relevance_score: float = 0.25
-    max_history_messages: int = 12
+    max_history_messages: int = 8
+    max_context_chars: int = 3500
+    ollama_keep_alive: str = "10m"
+    ollama_num_ctx: int = 4096
+    ollama_num_predict: int = 512
 
 
 settings = Settings()
