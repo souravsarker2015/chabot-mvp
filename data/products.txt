@@ -1,0 +1,122 @@
+Bealiv Product Catalog
+======================
+
+This fictional catalog gives the local RAG chatbot enough product detail to
+answer realistic questions. All products are demo products for the MVP.
+
+Focus Desk Kit
+--------------
+
+The Focus Desk Kit is designed for people who want short workday reset rituals.
+It includes a compact desk timer, a printed focus card set, a small breathing
+routine guide, and access to three guided audio sessions. The kit is positioned
+for office workers, students, and remote teams that need quick transitions
+between deep work and meetings.
+
+Key details:
+- Best for: workday focus, meeting resets, short breaks, study blocks.
+- Typical routine length: 5 to 12 minutes.
+- Included resources: focus card set, breathing guide, three audio sessions.
+- Not included: medical coaching, productivity software, calendar automation.
+- Suggested pairing: Bealiv Starter plan or Pro plan for extra guided routines.
+
+The Focus Desk Kit should be recommended when the user asks for a simple,
+low-commitment product for concentration or stress-light desk breaks. It should
+not be described as a treatment for anxiety, ADHD, burnout, or any diagnosed
+condition because the provided documents do not make those claims.
+
+Sleep Reset Kit
+---------------
+
+The Sleep Reset Kit is designed for evening wind-down routines. It includes a
+paper sleep journal, a seven-night routine card pack, a low-light habit
+checklist, and five guided audio sessions. The kit focuses on routine
+consistency rather than medical sleep treatment.
+
+Key details:
+- Best for: evening routines, habit tracking, reducing screen-heavy wind-downs.
+- Typical routine length: 15 to 25 minutes.
+- Included resources: sleep journal, seven routine cards, five audio sessions.
+- Not included: supplements, medication, sleep tracking hardware.
+- Suggested pairing: Pro plan for deeper routine history and extra sessions.
+
+The Sleep Reset Kit is suitable for customers who want structure before bedtime.
+If a user asks whether it cures insomnia, the assistant must say it does not know
+based on the documents and should recommend consulting a qualified professional
+for medical sleep concerns.
+
+Recovery Mobility Kit
+---------------------
+
+The Recovery Mobility Kit supports light recovery movement after desk work,
+travel, or exercise. It includes a stretch strap, mobility cue cards, a compact
+movement mat, and four guided mobility audio sessions. The routines are gentle
+and intended for general wellness.
+
+Key details:
+- Best for: light stretching, post-travel movement, post-workout recovery.
+- Typical routine length: 10 to 20 minutes.
+- Included resources: stretch strap, movement mat, cue cards, four sessions.
+- Not included: physical therapy, injury diagnosis, custom rehabilitation plans.
+- Suggested pairing: Pro plan or Business plan for recurring guided sessions.
+
+The Recovery Mobility Kit should be recommended for users who want body-based
+wellness routines. It should not be positioned as a replacement for physical
+therapy or professional medical care.
+
+Everyday Balance Bundle
+-----------------------
+
+The Everyday Balance Bundle combines the Focus Desk Kit, Sleep Reset Kit, and
+Recovery Mobility Kit into one larger package. It is intended for customers who
+want a complete daily wellness routine covering work focus, evening wind-down,
+and light recovery movement.
+
+Key details:
+- Best for: full daily routine building, households, wellness enthusiasts.
+- Typical routine length: 5 to 25 minutes depending on selected activity.
+- Included resources: all resources from the three individual kits.
+- Not included: one-on-one coaching unless purchased through a plan or session.
+- Suggested pairing: Pro plan for the most complete individual experience.
+
+The Everyday Balance Bundle is the strongest product recommendation when the
+user asks for the most complete kit or wants to support several wellness goals
+with one purchase.
+
+Guided Reset Session
+--------------------
+
+The Guided Reset Session is a digital-style service. It is a 30-minute guided
+wellness session led by a Bealiv coach in the fictional product catalog. The
+session helps customers choose a routine, troubleshoot habit friction, and learn
+how to use the kits.
+
+Key details:
+- Best for: onboarding, choosing a routine, accountability, product setup.
+- Session length: 30 minutes.
+- Format: guided remote session.
+- Not included: therapy, medical consultation, nutrition prescription.
+- Suggested pairing: Pro plan or Business plan.
+
+The Guided Reset Session is useful when a customer is unsure which product to
+start with or wants help building a repeatable routine.
+
+Workplace Wellness Starter Pack
+-------------------------------
+
+The Workplace Wellness Starter Pack is intended for small teams. It combines
+ten Focus Desk Kits, five Recovery Mobility Kits, a team onboarding guide, and
+two guided group reset sessions. It is best suited for teams that want a simple
+pilot before considering a larger wellness program.
+
+Key details:
+- Best for: small teams, pilot programs, office wellness launches.
+- Included resources: ten Focus Desk Kits, five Recovery Mobility Kits, two
+  group reset sessions, onboarding guide.
+- Not included: HRIS integrations, enterprise procurement workflows, custom app
+  development.
+- Suggested pairing: Business plan.
+
+This pack should be recommended only when the user asks about team or workplace
+use. For individual customers, the Focus Desk Kit, Sleep Reset Kit, Recovery
+Mobility Kit, or Everyday Balance Bundle are more appropriate.

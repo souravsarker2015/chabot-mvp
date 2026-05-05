@@ -10,3 +10,8 @@ and resets when the application restarts.
 
 Documents are loaded from the data directory. Only .txt files are supported in
 this first version.
+
+The demo data now includes multiple text files so retrieval can answer questions
+across general app information, FAQs, product catalog entries, and pricing
+details. Example files include sample.txt, faqs.txt, products.txt, and
+pricing.txt.

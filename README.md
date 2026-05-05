@@ -28,6 +28,9 @@ chatbot-mvp/
       app.js
   data/
     sample.txt
+    faqs.txt
+    pricing.txt
+    products.txt
   chroma_db/
   requirements.txt
   Dockerfile
@@ -85,9 +88,11 @@ Response:
 
 ## Documents
 
-Put `.txt` files in the `data/` directory. On startup, the app loads those files,
-splits them into chunks, embeds them with `nomic-embed-text`, and stores the
-chunks in ChromaDB.
+Put one or many `.txt` files in the `data/` directory. On startup, the app loads
+all `.txt` files, splits them into chunks, embeds them with `nomic-embed-text`,
+and stores the chunks in ChromaDB. The included demo data separates general
+sample information, FAQs, pricing, and product details so you can test
+multi-document retrieval.
 
 For this MVP, only `.txt` files are supported.
 
@@ -118,4 +123,10 @@ rebuilt:
 
 ```bash
 docker compose restart app
+```
+
+For larger changes to the demo documents, you can also rebuild and restart:
+
+```bash
+docker compose up -d --build
 ```

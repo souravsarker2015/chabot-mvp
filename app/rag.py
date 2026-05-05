@@ -15,7 +15,9 @@ from app.memory import ChatMessage
 SYSTEM_PROMPT = (
     "You are a helpful assistant. Answer using only the provided context when possible. "
     "If the answer is not in the context, say you do not know based on the provided documents. "
-    "Use the chat history only to maintain conversation continuity."
+    "Use the chat history only to maintain conversation continuity. When the user asks about "
+    "products, pricing, FAQs, or comparisons, combine relevant facts from all provided context "
+    "snippets. Do not invent product details, prices, policies, discounts, or availability."
 )
 
 NO_CONTEXT_ANSWER = (

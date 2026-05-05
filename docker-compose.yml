@@ -10,6 +10,7 @@ services:
       OLLAMA_BASE_URL: http://ollama:11434
       DATA_DIR: /app/data
       CHROMA_DIR: /app/chroma_db
+      RETRIEVAL_K: "6"
       ANONYMIZED_TELEMETRY: "False"
     volumes:
       - ./data:/app/data:ro

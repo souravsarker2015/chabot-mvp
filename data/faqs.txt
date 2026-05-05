@@ -1,0 +1,94 @@
+Bealiv Support FAQ
+==================
+
+General questions
+-----------------
+
+What is Bealiv?
+Bealiv is a fictional wellness commerce and booking platform used as demo data
+for the local RAG chatbot MVP. The platform helps customers discover wellness
+products, compare starter kits, book guided sessions, and understand simple
+membership options. The demo content is intentionally product-like so teams can
+test retrieval across product descriptions, pricing details, and common support
+questions.
+
+Can customers buy products directly from Bealiv?
+The demo company supports product discovery and checkout-style recommendations
+in the product catalog, but this MVP chatbot does not process orders, collect
+payments, or manage shipments. The chatbot can explain product features and
+pricing only when those details are available in the provided documents.
+
+Does Bealiv offer medical advice?
+No. Bealiv content is educational and wellness-oriented. Customers should not
+treat product descriptions, guides, or chatbot answers as medical advice. For
+medical concerns, customers should consult a qualified professional.
+
+Account and membership questions
+--------------------------------
+
+Do users need an account?
+For this demo, no authentication is implemented. The app uses a static user id
+named demo_user. Chat history is stored in memory and resets when the app
+restarts. A production version could replace this with real user accounts and a
+database-backed memory store.
+
+Can chat history be exported?
+The MVP does not include export tools. The memory layer is intentionally small
+so a future implementation can store messages in Redis, Postgres, or another
+service and then support export or analytics features.
+
+Does Bealiv support teams?
+The demo pricing file includes a Business plan intended for small teams. It is
+designed for shared product guidance, onboarding support, and managed wellness
+programs. Details such as seat limits, security reviews, and procurement terms
+are not included in this MVP demo data.
+
+Product usage questions
+-----------------------
+
+How should customers choose between starter kits?
+Customers should compare their goal, preferred routine length, and budget. The
+Focus Desk Kit is best for short workday resets, the Sleep Reset Kit is best for
+evening wind-down routines, and the Recovery Mobility Kit is best for light
+movement and post-workout recovery. Customers who want a broader daily routine
+can compare these kits with the Everyday Balance Bundle in the products file.
+
+Are Bealiv products physical or digital?
+The demo catalog contains both physical-style wellness kits and digital-style
+session products. Physical-style products include kits and bundles. Digital-style
+products include guided coaching sessions and workplace program support.
+
+Are products safe for children?
+The demo data does not define child safety guidance, pediatric use, or age
+restrictions. If a user asks about child safety, the assistant should say it
+does not know based on the provided documents.
+
+Shipping and returns
+--------------------
+
+What shipping options are available?
+The demo data does not include confirmed shipping carriers, delivery speeds, or
+shipping fees. If a user asks about exact shipping details, the assistant should
+say that the information is not available in the provided documents.
+
+What is the return policy?
+The demo data does not include a return policy. The assistant should not invent
+refund windows, restocking fees, or return eligibility.
+
+Can customers change or cancel a subscription?
+The pricing document describes monthly and annual plan options, but it does not
+define cancellation rules, refund terms, or renewal notices. The assistant should
+avoid making claims about cancellation details that are not in the context.
+
+RAG chatbot behavior questions
+------------------------------
+
+Why does the chatbot sometimes say it does not know?
+The chatbot is configured to answer from the provided local documents. If the
+retrieved context does not include the answer, it should politely say that it
+does not know based on the provided documents instead of guessing.
+
+Can more documents be added?
+Yes. Add more .txt files to the data directory and restart the app service so
+the vector store is rebuilt. This demo intentionally includes multiple files:
+sample.txt, faqs.txt, products.txt, and pricing.txt.

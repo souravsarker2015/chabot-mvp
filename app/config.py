@@ -18,7 +18,7 @@ class Settings(BaseSettings):
 
     chunk_size: int = 800
     chunk_overlap: int = 120
-    retrieval_k: int = 4
+    retrieval_k: int = 6
     min_relevance_score: float = 0.25
     max_history_messages: int = 12
 

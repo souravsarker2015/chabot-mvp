@@ -1,0 +1,116 @@
+Bealiv Pricing Guide
+====================
+
+This fictional pricing guide is demo data for the local RAG chatbot. Prices are
+sample prices and should only be answered from this document.
+
+Subscription plans
+------------------
+
+Starter plan
+Price: 9 USD per month or 90 USD per year.
+
+The Starter plan is for individuals who want basic guided routines and product
+support. It includes access to the standard routine library, basic chat-style
+product guidance, and saved preferences in a future production version. In this
+MVP, user identity is static and stored as demo_user, so saved preferences are
+not implemented.
+
+Starter plan includes:
+- Standard guided routine library.
+- Product guidance based on available documents.
+- Basic onboarding content.
+- Best fit for new customers testing Bealiv.
+
+Starter plan does not include:
+- One-on-one coaching.
+- Team onboarding.
+- Workplace wellness reporting.
+- Custom integrations.
+
+Pro plan
+Price: 24 USD per month or 240 USD per year.
+
+The Pro plan is for individuals who want deeper routine support. It includes all
+Starter features plus expanded guided sessions, routine planning templates, and
+priority product guidance. It is the recommended plan for customers buying the
+Everyday Balance Bundle or combining several kits.
+
+Pro plan includes:
+- Everything in Starter.
+- Expanded guided session library.
+- Routine planning templates.
+- Priority product guidance.
+- Best fit for customers with several wellness goals.
+
+Pro plan does not include:
+- Business team administration.
+- Workplace program launch support.
+- Procurement or custom compliance reviews.
+
+Business plan
+Price: 149 USD per month for a small team pilot.
+
+The Business plan is for small teams testing workplace wellness routines. It is
+recommended with the Workplace Wellness Starter Pack. It includes team
+onboarding support, group reset session planning, and manager-facing launch
+materials.
+
+Business plan includes:
+- Team onboarding support.
+- Group reset session planning.
+- Workplace launch materials.
+- Product recommendations for small teams.
+- Best fit for workplace pilots and small team programs.
+
+Business plan does not include:
+- Enterprise SSO.
+- HRIS integrations.
+- Custom procurement workflows.
+- Guaranteed clinical outcomes.
+
+Product prices
+--------------
+
+Focus Desk Kit
+Price: 39 USD.
+Best paired with: Starter plan.
+Recommended for: workday focus, short resets, remote workers, students.
+
+Sleep Reset Kit
+Price: 49 USD.
+Best paired with: Pro plan.
+Recommended for: evening routines, wind-down habits, sleep journaling.
+
+Recovery Mobility Kit
+Price: 59 USD.
+Best paired with: Pro plan.
+Recommended for: light stretching, recovery movement, travel resets.
+
+Everyday Balance Bundle
+Price: 129 USD.
+Best paired with: Pro plan.
+Recommended for: customers who want focus, sleep, and recovery routines in one
+bundle.
+
+Guided Reset Session
+Price: 35 USD per 30-minute session.
+Best paired with: Pro plan or Business plan.
+Recommended for: onboarding, routine selection, accountability, and product
+setup.
+
+Workplace Wellness Starter Pack
+Price: 499 USD.
+Best paired with: Business plan.
+Recommended for: small teams running a pilot wellness program.
+
+Discount and billing notes
+--------------------------
+
+Annual billing provides two months free for Starter and Pro compared with paying
+month to month for twelve months. The Business plan is listed only as a monthly
+pilot price in this demo data.
+
+The provided documents do not define coupons, refund policies, free trials,
+student discounts, cancellation windows, taxes, shipping fees, or regional
+pricing. The assistant should not invent those details.
