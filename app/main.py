@@ -74,7 +74,7 @@ def chat(request: ChatRequest) -> ChatResponse:
                 status_code=503,
                 detail=(
                     "Ollama is unavailable or a required model is missing. "
-                    "Pull llama3.1 and nomic-embed-text, then try again."
+                    f"Pull {settings.chat_model} and {settings.embedding_model}, then try again."
                 ),
             ) from exc
         raise HTTPException(status_code=500, detail="Failed to generate an answer.") from exc

@@ -9,7 +9,7 @@ class Settings(BaseSettings):
 
     user_id: str = "demo_user"
     ollama_base_url: str = "http://ollama:11434"
-    chat_model: str = "llama3.1"
+    chat_model: str = "llama3.2:3b"
     embedding_model: str = "nomic-embed-text"
 
     data_dir: Path = Path("/app/data")

@@ -8,7 +8,7 @@ Ollama. The backend serves a simple static chat UI and exposes a `/chat` API.
 - Backend: FastAPI
 - Frontend: static HTML/CSS/JS served by FastAPI
 - RAG: LangChain
-- LLM: Ollama with `llama3.1`
+- LLM: Ollama with `llama3.2:3b` by default
 - Embeddings: Ollama with `nomic-embed-text`
 - Vector store: ChromaDB
 - Runtime: Docker Compose
@@ -50,9 +50,17 @@ docker compose up --build
 In another terminal, pull the required Ollama models:
 
 ```bash
-docker exec -it chatbot-mvp-ollama ollama pull llama3.1
+docker exec -it chatbot-mvp-ollama ollama pull llama3.2:3b
 docker exec -it chatbot-mvp-ollama ollama pull nomic-embed-text
 ```
+
+Optional higher-quality but slower chat model:
+
+```bash
+docker exec -it chatbot-mvp-ollama ollama pull llama3.1
+```
+
+To use it, set `CHAT_MODEL=llama3.1` in your environment and restart the app.
 
 Open the app:
 
@@ -82,7 +90,7 @@ Response:
 
 ```json
 {
-  "answer": "The chatbot uses llama3.1 as the chat model."
+  "answer": "The chatbot uses llama3.2:3b as the chat model."
 }
 ```
 
@@ -107,9 +115,14 @@ the model is already loaded. This MVP keeps the Ollama model warm for 10 minutes
 limits generated answers to 512 tokens, retrieves 4 chunks by default, and caps
 the context sent to the model.
 
+The default model is `llama3.2:3b` because it is faster for local MVP use than
+`llama3.1`. If you prefer stronger answers and can accept slower latency, switch
+`CHAT_MODEL` to `llama3.1`.
+
 Useful tuning options in `.env.example`:
 
 ```text
+CHAT_MODEL=llama3.2:3b
 RETRIEVAL_K=4
 MAX_CONTEXT_CHARS=3500
 OLLAMA_KEEP_ALIVE=10m
