@@ -1,18 +1,130 @@
-Bealiv MVP Chatbot is a local retrieval-augmented generation chatbot.
+Here’s a **clear, structured overview of BEALIV (ALIV)** based on your link and verified sources:
 
-The MVP uses FastAPI for the backend, LangChain for the RAG pipeline, ChromaDB
-for local vector storage, and Ollama for local LLM inference.
+---
 
-The default chat model is llama3.2:3b for faster local responses. The embedding
-model is nomic-embed-text.
+# 🌐 What is BEALIV (ALIV)?
 
-For this MVP, the static user id is demo_user. Chat history is stored in memory
-and resets when the application restarts.
+**ALIV (BeAliv Limited)** is a **telecommunications company** based in **The Bahamas** that provides mobile and internet services. ([Powertec Information Portal][1])
 
-Documents are loaded from the data directory. Only .txt files are supported in
-this first version.
+* Founded: **2016** ([Powertec Information Portal][1])
+* Industry: **Telecommunications (mobile + internet services)** ([Dun & Bradstreet][2])
+* Type: **Mobile Network Operator** ([Powertec Information Portal][1])
+* Headquarters: **Nassau, Bahamas** ([Dun & Bradstreet][2])
 
-The demo data now includes multiple text files so retrieval can answer questions
-across general app information, FAQs, product catalog entries, and pricing
-details. Example files include sample.txt, faqs.txt, products.txt, and
-pricing.txt.
+---
+
+# 🏢 Ownership & Background
+
+* ALIV is a **subsidiary of Cable Bahamas Ltd.** ([Powertec Information Portal][1])
+* Ownership:
+
+  * Majority: **Cable Bahamas Ltd.**
+  * Minority: **Government of The Bahamas** ([Powertec Information Portal][1])
+* Purpose:
+
+  * Created to **increase competition** in the telecom market
+  * Offer better services and pricing alternatives ([Powertec Information Portal][1])
+
+---
+
+# 📱 What Services BEALIV Provides
+
+## 1. Mobile Services
+
+* Prepaid & postpaid plans
+* Voice calls, SMS, and mobile data
+* International calling options ([ALIV][3])
+
+## 2. Internet & Data
+
+* Mobile internet (4G LTE / LTE-A)
+* Broadband and WiFi solutions ([ALIV][3])
+
+## 3. Devices & Products
+
+* Smartphones
+* SIM cards / eSIM
+* Accessories (earbuds, etc.) ([ALIV][4])
+
+## 4. Roaming & Global Connectivity
+
+* International roaming support
+* Global calling services ([ALIV][3])
+
+## 5. Digital Services
+
+* MyALIV App for:
+
+  * Managing plans
+  * Tracking usage
+  * Payments and top-ups ([ALIV][4])
+
+---
+
+# 🚀 Network & Technology
+
+* Uses **modern LTE (4G) network technology** ([Powertec Information Portal][1])
+* Also supports **3G and LTE Advanced (4.5G)** ([Powertec Information Portal][1])
+* Designed for:
+
+  * Faster data speeds
+  * Better mobile experience
+
+---
+
+# 🎯 Company Vision / Positioning
+
+ALIV positions itself as:
+
+* A **“digital lifestyle partner”** ([Bahamas Local][5])
+* Focused on:
+
+  * Customer experience
+  * Affordable plans
+  * Modern mobile technology
+
+It aims to:
+
+* “Reinvent how consumers interact with mobile devices” ([Bahamas Local][5])
+
+---
+
+# 👥 Company Size & Operations
+
+* Employees: ~600+ (approx.) ([Datanyze][6])
+* Operates across multiple islands in The Bahamas
+* Provides **24/7 customer support** ([ALIV][7])
+
+---
+
+# 📌 Key Highlights
+
+* One of the **main telecom providers in The Bahamas**
+* Competes with other national operators
+* Offers **end-to-end mobile ecosystem**:
+
+  * Plans + devices + apps + support
+
+---
+
+# 🧾 Simple Summary
+
+**BEALIV (ALIV)** is a **Bahamian mobile network company** that provides:
+
+* Phone plans
+* Internet/data services
+* Devices and digital tools
+
+👉 Its main goal is to deliver **modern, reliable, and affordable telecom services** using advanced LTE technology.
+
+---
+
+If you want, I can break this down further (like **business model, pricing strategy, or technical architecture**) or compare ALIV with competitors.
+
+[1]: https://portal.powertec.com.au/industry-resources/companies/aliv?utm_source=chatgpt.com "ALIV | Powertec Information Portal"
+[2]: https://www.dnb.com/business-directory/company-profiles.be_aliv_limited.9a18f7578fcfb31cfd2f5b442ca8e668.html?utm_source=chatgpt.com "Be Aliv Limited Company Profile | NASSAU, New Providence | Competitors ..."
+[3]: https://www.bealiv.com/faqs-services/?utm_source=chatgpt.com "ALIV Services FAQs - ALIV"
+[4]: https://www.bealiv.com/?utm_source=chatgpt.com "Home - ALIV"
+[5]: https://www.bahamaslocal.com/showlisting/20026/Aliv.html?utm_source=chatgpt.com "Aliv - Nassau - Nassau / Paradise Island, Bahamas"
+[6]: https://www.datanyze.com/companies/aliv/417972764?utm_source=chatgpt.com "Aliv Company Profile | Management and Employees List - Datanyze"
+[7]: https://www.bealiv.com/contact/?utm_source=chatgpt.com "Contact Us - ALIV"

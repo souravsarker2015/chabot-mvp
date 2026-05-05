@@ -1,116 +1,229 @@
-Bealiv Pricing Guide
-====================
+Bealiv Store Pricing Guide
+==========================
 
-This fictional pricing guide is demo data for the local RAG chatbot. Prices are
-sample prices and should only be answered from this document.
+This document summarizes the prices from the Bealiv store plan catalog. Use
+these prices for questions about prepaid, postpaid, add-on, senior postpaid,
+roaming, broadband, and global plans.
 
-Subscription plans
+Important pricing notes
+-----------------------
+
+- All prices are shown in USD.
+- The store page shows buy, buy now, or sign up actions, but this chatbot MVP
+  does not process purchases.
+- Some plan values include an asterisk in the plan catalog screenshots. The
+  screenshots do not include the footnote text, so the assistant should not
+  invent restrictions, fair-use rules, taxes, fees, or extra terms.
+- The provided plan screenshots do not define refunds, cancellation policies,
+  activation fees, taxes, discounts, contract terms, or regional availability.
+
+Prepaid plan prices
+-------------------
+
+freedom5 costs 5 USD.
+- Duration: 1 day.
+- Data: 2GB.
+
+freedom8 costs 8 USD.
+- Duration: 7 days.
+- Data: 1GB.
+
+freedom15 costs 15 USD.
+- Duration: 7 days.
+- Data: 3GB.
+
+freedom45 costs 45 USD.
+- Duration: 7 days.
+- Data: unlimited.
+
+liberty40 costs 40 USD.
+- Duration: 30 days.
+- Data: 5GB.
+
+liberty70 costs 70 USD.
+- Duration: 30 days.
+- Data: 14GB.
+
+liberty120 costs 120 USD.
+- Duration: 30 days.
+- Data: unlimited.
+
+Postpaid plan prices
+--------------------
+
+liberty more costs 59.99 USD.
+- Duration: 30 days.
+- Data: 12GB.
+- Minutes: 700.
+- Text: 700.
+- Roam free: N/A.
+
+liberty prime costs 74.99 USD.
+- Duration: 30 days.
+- Data: 15GB.
+- Minutes: 800.
+- Text: 800.
+- Roam free: yes.
+
+liberty premium costs 99.99 USD.
+- Duration: 30 days.
+- Data: 20GB.
+- Minutes: 1200.
+- Text: 1200.
+- Roam free: yes.
+
+liberty elite costs 149.99 USD.
+- Duration: 30 days.
+- Data: unlimited.
+- Minutes: unlimited.
+- Text: unlimited.
+- Roam free: yes.
+
+Add-on plan prices
 ------------------
 
-Starter plan
-Price: 9 USD per month or 90 USD per year.
+freedom data 1 costs 5 USD and includes 1GB.
+freedom data 2 costs 10 USD and includes 2GB.
+freedom data 3 costs 16 USD and includes 3GB.
+freedom data 10 costs 31 USD and includes 10GB.
 
-The Starter plan is for individuals who want basic guided routines and product
-support. It includes access to the standard routine library, basic chat-style
-product guidance, and saved preferences in a future production version. In this
-MVP, user identity is static and stored as demo_user, so saved preferences are
-not implemented.
+liberty data 1 costs 5 USD and includes 1GB.
+liberty data 2 costs 10 USD and includes 2GB.
+liberty data 3 costs 16 USD and includes 3GB.
+liberty data 10 costs 31 USD and includes 10GB.
 
-Starter plan includes:
-- Standard guided routine library.
-- Product guidance based on available documents.
-- Basic onboarding content.
-- Best fit for new customers testing Bealiv.
+freedom talk 100 costs 5 USD and includes 100 talk minutes.
+liberty talk 100 costs 5 USD and includes 100 talk minutes.
 
-Starter plan does not include:
-- One-on-one coaching.
-- Team onboarding.
-- Workplace wellness reporting.
-- Custom integrations.
+freedom text 100 costs 5 USD and includes 100 text.
+liberty text 100 costs 5 USD and includes 100 text.
 
-Pro plan
-Price: 24 USD per month or 240 USD per year.
+Senior postpaid plan prices
+---------------------------
 
-The Pro plan is for individuals who want deeper routine support. It includes all
-Starter features plus expanded guided sessions, routine planning templates, and
-priority product guidance. It is the recommended plan for customers buying the
-Everyday Balance Bundle or combining several kits.
+liberty more 24m Sr costs 38.99 USD.
+- Duration: 30 days.
+- Data: 12GB.
+- Minutes: 700.
+- Text: 700.
+- Roam free: N/A.
 
-Pro plan includes:
-- Everything in Starter.
-- Expanded guided session library.
-- Routine planning templates.
-- Priority product guidance.
-- Best fit for customers with several wellness goals.
+liberty prime 24m Sr costs 52.59 USD.
+- Duration: 30 days.
+- Data: 15GB.
+- Minutes: 800.
+- Text: 800.
+- Roam free: yes.
 
-Pro plan does not include:
-- Business team administration.
-- Workplace program launch support.
-- Procurement or custom compliance reviews.
+liberty premium 24m Sr costs 69.99 USD.
+- Duration: 30 days.
+- Data: 20GB.
+- Minutes: 1200.
+- Text: 1200.
+- Roam free: yes.
 
-Business plan
-Price: 149 USD per month for a small team pilot.
+liberty elite 24m Sr costs 104.99 USD.
+- Duration: 30 days.
+- Data: unlimited.
+- Minutes: unlimited.
+- Text: unlimited.
+- Roam free: yes.
 
-The Business plan is for small teams testing workplace wellness routines. It is
-recommended with the Workplace Wellness Starter Pack. It includes team
-onboarding support, group reset session planning, and manager-facing launch
-materials.
+Roaming plan prices
+-------------------
 
-Business plan includes:
-- Team onboarding support.
-- Group reset session planning.
-- Workplace launch materials.
-- Product recommendations for small teams.
-- Best fit for workplace pilots and small team programs.
+roam20 costs 20 USD.
+- Duration: 7 days.
+- Data: 0.25GB.
+- Type: prepaid.
 
-Business plan does not include:
-- Enterprise SSO.
-- HRIS integrations.
-- Custom procurement workflows.
-- Guaranteed clinical outcomes.
+roam30 costs 30 USD.
+- Duration: 7 days.
+- Data: 0.5GB.
+- Type: prepaid.
 
-Product prices
---------------
+roam50 costs 50 USD.
+- Duration: 14 days.
+- Data: 1GB.
+- Type: prepaid.
 
-Focus Desk Kit
-Price: 39 USD.
-Best paired with: Starter plan.
-Recommended for: workday focus, short resets, remote workers, students.
+travel20 costs 18 USD.
+- Duration: 7 days.
+- Data: 0.25GB.
+- Type: postpaid.
 
-Sleep Reset Kit
-Price: 49 USD.
-Best paired with: Pro plan.
-Recommended for: evening routines, wind-down habits, sleep journaling.
+travel30 costs 27 USD.
+- Duration: 7 days.
+- Data: 0.5GB.
+- Type: postpaid.
 
-Recovery Mobility Kit
-Price: 59 USD.
-Best paired with: Pro plan.
-Recommended for: light stretching, recovery movement, travel resets.
+travel50 costs 45 USD.
+- Duration: 14 days.
+- Data: 1GB.
+- Type: postpaid.
 
-Everyday Balance Bundle
-Price: 129 USD.
-Best paired with: Pro plan.
-Recommended for: customers who want focus, sleep, and recovery routines in one
-bundle.
+roameasy carib costs 25 USD.
+- Duration: 7 days.
+- Data: 1.5GB.
+- Type: prepaid.
 
-Guided Reset Session
-Price: 35 USD per 30-minute session.
-Best paired with: Pro plan or Business plan.
-Recommended for: onboarding, routine selection, accountability, and product
-setup.
+roameasy usa & can costs 25 USD.
+- Duration: 7 days.
+- Data: 2GB.
+- Type: prepaid.
 
-Workplace Wellness Starter Pack
-Price: 499 USD.
-Best paired with: Business plan.
-Recommended for: small teams running a pilot wellness program.
+roameasy europe costs 30 USD.
+- Duration: 7 days.
+- Data: 1GB.
+- Type: prepaid.
 
-Discount and billing notes
---------------------------
+Broadband plan prices
+---------------------
 
-Annual billing provides two months free for Starter and Pro compared with paying
-month to month for twelve months. The Business plan is listed only as a monthly
-pilot price in this demo data.
+mifi75 costs 75 USD.
+- Duration: 30 days.
+- Data: 50GB.
+- Type: prepaid.
 
-The provided documents do not define coupons, refund policies, free trials,
-student discounts, cancellation windows, taxes, shipping fees, or regional
-pricing. The assistant should not invent those details.
+mifi90 costs 90 USD.
+- Duration: 30 days.
+- Data: 125GB.
+- Type: prepaid.
+
+mifi140 costs 140 USD.
+- Duration: 30 days.
+- Data: 200GB.
+- Type: prepaid.
+
+tab75 costs 75 USD.
+- Duration: 30 days.
+- Data: 50GB.
+- Type: prepaid.
+
+tab90 costs 90 USD.
+- Duration: 30 days.
+- Data: 125GB.
+- Type: prepaid.
+
+tab140 costs 140 USD.
+- Duration: 30 days.
+- Data: 200GB.
+- Type: prepaid.
+
+Infinite500 costs 99 USD.
+- Duration: 30 days.
+- Data: 500GB.
+- Type: postpaid.
+
+Infinite1000 costs 159 USD.
+- Duration: 30 days.
+- Data: 1000GB.
+- Type: postpaid.
+
+Global plan prices
+------------------
+
+liberty global Haiti costs 10 USD and includes 30 minutes.
+liberty global Caribbean costs 21 USD and includes 50 minutes.
+liberty global China costs 21 USD and includes 250 minutes.
+liberty global Europe costs 21 USD and includes 400 minutes.

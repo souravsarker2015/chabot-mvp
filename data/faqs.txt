@@ -1,94 +1,172 @@
-Bealiv Support FAQ
-==================
+Here’s a **clean, structured extraction of the key text/content** from your provided page:
 
-General questions
------------------
+---
 
-What is Bealiv?
-Bealiv is a fictional wellness commerce and booking platform used as demo data
-for the local RAG chatbot MVP. The platform helps customers discover wellness
-products, compare starter kits, book guided sessions, and understand simple
-membership options. The demo content is intentionally product-like so teams can
-test retrieval across product descriptions, pricing details, and common support
-questions.
+# 📱 ALIV Mobile FAQs (Main Topics & Details)
 
-Can customers buy products directly from Bealiv?
-The demo company supports product discovery and checkout-style recommendations
-in the product catalog, but this MVP chatbot does not process orders, collect
-payments, or manage shipments. The chatbot can explain product features and
-pricing only when those details are available in the provided documents.
+## 🔹 General Structure of the FAQ Page
 
-Does Bealiv offer medical advice?
-No. Bealiv content is educational and wellness-oriented. Customers should not
-treat product descriptions, guides, or chatbot answers as medical advice. For
-medical concerns, customers should consult a qualified professional.
+The page is organized into multiple categories of mobile-related FAQs, including:
 
-Account and membership questions
---------------------------------
+* **Prepaid Plans**
+* **eSIM**
+* **Broadband**
+* **Customer Services**
+* **MiFi**
+* **Roaming**
+* **Ring Products**
+* **Technical**
+* **ALIV App**
+* **Extra Features (e.g., WhatsApp)** ([ALIV][1])
 
-Do users need an account?
-For this demo, no authentication is implemented. The app uses a static user id
-named demo_user. Chat history is stored in memory and resets when the app
-restarts. A production version could replace this with real user accounts and a
-database-backed memory store.
+---
 
-Can chat history be exported?
-The MVP does not include export tools. The memory layer is intentionally small
-so a future implementation can store messages in Redis, Postgres, or another
-service and then support export or analytics features.
+# 📊 Key FAQ Content (Important Details)
 
-Does Bealiv support teams?
-The demo pricing file includes a Business plan intended for small teams. It is
-designed for shared product guidance, onboarding support, and managed wellness
-programs. Details such as seat limits, security reviews, and procurement terms
-are not included in this MVP demo data.
+## 📦 Prepaid Plans
 
-Product usage questions
------------------------
+* New prepaid plans were introduced to better meet **growing data needs** and provide more value. ([ALIV][2])
+* New plans include:
 
-How should customers choose between starter kits?
-Customers should compare their goal, preferred routine length, and budget. The
-Focus Desk Kit is best for short workday resets, the Sleep Reset Kit is best for
-evening wind-down routines, and the Recovery Mobility Kit is best for light
-movement and post-workout recovery. Customers who want a broader daily routine
-can compare these kits with the Everyday Balance Bundle in the products file.
+  * More data
+  * Unlimited local talk
+  * Talk & text to USA and Canada
+  * Some plans include **unlimited data, talk, and text** ([ALIV][2])
+* Existing plans:
 
-Are Bealiv products physical or digital?
-The demo catalog contains both physical-style wellness kits and digital-style
-session products. Physical-style products include kits and bundles. Digital-style
-products include guided coaching sessions and workplace program support.
+  * Stay active until expiration
+  * Will not auto-renew after new plans launch ([ALIV][2])
+* Plans can be purchased via:
 
-Are products safe for children?
-The demo data does not define child safety guidance, pediatric use, or age
-restrictions. If a user asks about child safety, the assistant should say it
-does not know based on the provided documents.
+  * MyALIV app
+  * Website
+  * Kiosks / stores ([ALIV][3])
 
-Shipping and returns
---------------------
+---
 
-What shipping options are available?
-The demo data does not include confirmed shipping carriers, delivery speeds, or
-shipping fees. If a user asks about exact shipping details, the assistant should
-say that the information is not available in the provided documents.
+## 📶 eSIM
 
-What is the return policy?
-The demo data does not include a return policy. The assistant should not invent
-refund windows, restocking fees, or return eligibility.
+* eSIM = **digital SIM (no physical card needed)** ([ALIV][4])
+* Benefits:
 
-Can customers change or cancel a subscription?
-The pricing document describes monthly and annual plan options, but it does not
-define cancellation rules, refund terms, or renewal notices. The assistant should
-avoid making claims about cancellation details that are not in the context.
+  * Flexibility managing plans
+  * Can use alongside physical SIM (dual usage) ([ALIV][4])
+* Requirements:
 
-RAG chatbot behavior questions
-------------------------------
+  * Device must support eSIM
+* Purchase:
 
-Why does the chatbot sometimes say it does not know?
-The chatbot is configured to answer from the provided local documents. If the
-retrieved context does not include the answer, it should politely say that it
-does not know based on the provided documents instead of guessing.
+  * Available at ALIV stores
+* Works for roaming (recommended physical SIM for travel) ([ALIV][4])
 
-Can more documents be added?
-Yes. Add more .txt files to the data directory and restart the app service so
-the vector store is rebuilt. This demo intentionally includes multiple files:
-sample.txt, faqs.txt, products.txt, and pricing.txt.
+---
+
+## 🌐 Broadband
+
+* ALIV offers **wireless broadband devices**
+* No contract required (in most cases)
+* Pricing varies by device/plan ([ALIV][1])
+
+---
+
+## 👨‍🔧 Customer Services
+
+* Phone repairs handled at ALIV locations
+* Customer support available via:
+
+  * Phone (611)
+  * Stores
+  * App ([ALIV][3])
+
+---
+
+## 📡 MiFi (Portable WiFi)
+
+* Portable WiFi device (connect multiple devices) ([ALIV][5])
+* Features:
+
+  * Connect up to ~10 devices
+  * No overage charges (unlimited plans)
+* Limitation:
+
+  * Speeds reduce after **fair usage limit**
+* Usage:
+
+  * Only works within The Bahamas ([ALIV][5])
+
+---
+
+## 🌍 Roaming
+
+* Available in **190+ countries** ([ALIV][6])
+* Activation:
+
+  * Automatically enabled (need active plan)
+* You can:
+
+  * Buy roaming plans/add-ons
+  * Check balance using `*201#` ([ALIV][6])
+
+---
+
+## ⚙️ Technical
+
+* 4G LTE = faster and more modern than 3G ([ALIV][7])
+* Device compatibility:
+
+  * Must support LTE Band 13 & 4
+* Typical speeds:
+
+  * Peak: ~5 Mbps download
+  * Off-peak: up to ~13 Mbps ([ALIV][7])
+
+---
+
+## 📱 ALIV App
+
+* Features:
+
+  * Buy plans
+  * Track usage (data, talk, text)
+  * Manage auto-renew
+* Security:
+
+  * Requires verification code login ([ALIV][8])
+
+---
+
+## 💬 Extra Features (WhatsApp)
+
+* **Zero-rated WhatsApp** (doesn’t use main data) ([ALIV][9])
+* Includes:
+
+  * Messages
+  * Calls
+  * Media
+* Only works within ALIV network (not roaming) ([ALIV][9])
+
+---
+
+# 🧾 Summary
+
+The ALIV Mobile FAQ page provides a full support overview covering:
+
+* Plans & pricing (especially prepaid updates)
+* SIM/eSIM setup
+* Internet & roaming services
+* Device compatibility and performance
+* App usage and extra benefits (like WhatsApp data)
+
+---
+
+If you want, I can extract **every single FAQ question + answer in full detail** (like a complete document copy), or convert it into a **PDF / structured document**.
+
+[1]: https://www.bealiv.com/aliv-mobile-faqs/?utm_source=chatgpt.com "Mobile FAQS - ALIV - bealiv.com"
+[2]: https://www.bealiv.com/faqs-prepaid-plans/?utm_source=chatgpt.com "Prepaid Plans FAQs - ALIV - bealiv.com"
+[3]: https://www.bealiv.com/faqs-services/?utm_source=chatgpt.com "ALIV Services FAQs - ALIV"
+[4]: https://www.bealiv.com/faqs-esim/?utm_source=chatgpt.com "eSim FAQs - ALIV"
+[5]: https://www.bealiv.com/faqs-mifi/?utm_source=chatgpt.com "MiFi FAQs - ALIV"
+[6]: https://www.bealiv.com/faqs-roaming/?utm_source=chatgpt.com "Roaming FAQs - ALIV"
+[7]: https://www.bealiv.com/faqs-technical/?utm_source=chatgpt.com "Technical FAQs - ALIV - bealiv.com"
+[8]: https://www.bealiv.com/faqs-aliv-app/?utm_source=chatgpt.com "ALIV App FAQs - ALIV"
+[9]: https://www.bealiv.com/faqs-extra/?utm_source=chatgpt.com "Extra FAQs - ALIV - bealiv.com"
