@@ -1,0 +1,121 @@
+# Local RAG Chatbot MVP
+
+This is a small local RAG chatbot built with FastAPI, LangChain, ChromaDB, and
+Ollama. The backend serves a simple static chat UI and exposes a `/chat` API.
+
+## Stack
+
+- Backend: FastAPI
+- Frontend: static HTML/CSS/JS served by FastAPI
+- RAG: LangChain
+- LLM: Ollama with `llama3.1`
+- Embeddings: Ollama with `nomic-embed-text`
+- Vector store: ChromaDB
+- Runtime: Docker Compose
+
+## Project Structure
+
+```text
+chatbot-mvp/
+  app/
+    main.py
+    rag.py
+    memory.py
+    config.py
+    static/
+      index.html
+      style.css
+      app.js
+  data/
+    sample.txt
+  chroma_db/
+  requirements.txt
+  Dockerfile
+  docker-compose.yml
+  README.md
+  .env.example
+```
+
+## Run Locally
+
+Start the services:
+
+```bash
+docker compose up --build
+```
+
+In another terminal, pull the required Ollama models:
+
+```bash
+docker exec -it chatbot-mvp-ollama ollama pull llama3.1
+docker exec -it chatbot-mvp-ollama ollama pull nomic-embed-text
+```
+
+Open the app:
+
+```text
+http://localhost:8000
+```
+
+Ollama is exposed at:
+
+```text
+http://localhost:11434
+```
+
+## API
+
+### `POST /chat`
+
+Request:
+
+```json
+{
+  "message": "What model does this chatbot use?"
+}
+```
+
+Response:
+
+```json
+{
+  "answer": "The chatbot uses llama3.1 as the chat model."
+}
+```
+
+## Documents
+
+Put `.txt` files in the `data/` directory. On startup, the app loads those files,
+splits them into chunks, embeds them with `nomic-embed-text`, and stores the
+chunks in ChromaDB.
+
+For this MVP, only `.txt` files are supported.
+
+## Chat History
+
+The app uses a static user id:
+
+```text
+demo_user
+```
+
+Chat history is stored in memory and resets when the app restarts. The
+`InMemoryChatHistory` class is intentionally small so it can be replaced later
+with Redis or Postgres.
+
+## Troubleshooting
+
+If `/chat` returns an Ollama error, confirm the Ollama container is running and
+both models are pulled:
+
+```bash
+docker ps
+docker exec -it chatbot-mvp-ollama ollama list
+```
+
+If you add or change documents, restart the app service so the vector store is
+rebuilt:
+
+```bash
+docker compose restart app
+```

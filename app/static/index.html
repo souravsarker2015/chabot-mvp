@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Local RAG Chat</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="chat-shell">
+      <header class="chat-header">
+        <div>
+          <p class="eyebrow">Local RAG MVP</p>
+          <h1>Document Chat</h1>
+        </div>
+        <span class="status" id="status">Ready</span>
+      </header>
+
+      <section class="messages" id="messages" aria-live="polite">
+        <article class="message assistant">
+          <div class="bubble">
+            Ask a question about the documents in the local data folder.
+          </div>
+        </article>
+      </section>
+
+      <form class="composer" id="chat-form">
+        <input
+          id="message-input"
+          type="text"
+          autocomplete="off"
+          placeholder="Type your question..."
+          aria-label="Message"
+          required
+        />
+        <button id="send-button" type="submit">Send</button>
+      </form>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

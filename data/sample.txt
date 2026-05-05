@@ -1,0 +1,12 @@
+Bealiv MVP Chatbot is a local retrieval-augmented generation chatbot.
+
+The MVP uses FastAPI for the backend, LangChain for the RAG pipeline, ChromaDB
+for local vector storage, and Ollama for local LLM inference.
+
+The default chat model is llama3.1. The embedding model is nomic-embed-text.
+
+For this MVP, the static user id is demo_user. Chat history is stored in memory
+and resets when the application restarts.
+
+Documents are loaded from the data directory. Only .txt files are supported in
+this first version.
