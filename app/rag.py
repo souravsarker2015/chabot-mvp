@@ -18,13 +18,34 @@ SYSTEM_PROMPT = (
     "If the answer is not in the context, say you do not know based on the provided documents. "
     "Use the chat history only to maintain conversation continuity. When the user asks about "
     "products, pricing, FAQs, or comparisons, combine relevant facts from all provided context "
-    "snippets. Do not invent product details, prices, policies, discounts, or availability."
+    "snippets. Do not mention file names, source labels, retrieval snippets, or internal storage "
+    "details unless the user explicitly asks for sources. Do not ask whether you should show file "
+    "contents; answer the user's question directly from the relevant context. Do not invent "
+    "product details, prices, policies, discounts, or availability."
 )
 
 NO_CONTEXT_ANSWER = (
     "I do not know based on the provided documents. The available context does not contain "
     "enough information to answer that."
 )
+
+ACKNOWLEDGEMENT_ANSWERS = {
+    "ok": "Got it. Ask me anything else about the provided documents.",
+    "okay": "Got it. Ask me anything else about the provided documents.",
+    "thanks": "You're welcome. Ask me anything else about the provided documents.",
+    "thank you": "You're welcome. Ask me anything else about the provided documents.",
+}
+
+FOLLOW_UP_TERMS = {
+    "yes",
+    "yeah",
+    "yep",
+    "sure",
+    "please",
+    "show me",
+    "tell me more",
+    "more",
+}
 
 
 class RagInitializationError(RuntimeError):
@@ -101,13 +122,19 @@ class RagService:
                 ) from exc
 
     def answer(self, question: str, history: list[ChatMessage]) -> str:
+        quick_answer = self._quick_conversational_answer(question)
+        if quick_answer:
+            return quick_answer
+
+        retrieval_question = self._expand_follow_up_question(question, history)
+
         if not self._ready:
             self.initialize()
 
         if self._vector_store is None or self._chat_model is None:
             raise RagInitializationError("RAG service is not initialized.")
 
-        context = self._retrieve_context(question)
+        context = self._retrieve_context(retrieval_question)
         if not context:
             return NO_CONTEXT_ANSWER
 
@@ -120,6 +147,30 @@ class RagService:
 
         response = self._chat_model.invoke(messages)
         return str(response.content).strip()
+
+    def _quick_conversational_answer(self, question: str) -> str | None:
+        normalized = question.strip().lower().strip(".! ")
+        return ACKNOWLEDGEMENT_ANSWERS.get(normalized)
+
+    def _expand_follow_up_question(self, question: str, history: list[ChatMessage]) -> str:
+        normalized = question.strip().lower().strip(".! ")
+        if normalized not in FOLLOW_UP_TERMS:
+            return question
+
+        last_user_message = self._last_user_message(history)
+        if not last_user_message:
+            return question
+
+        return (
+            f"The user replied '{question}' as a follow-up to this previous request: "
+            f"{last_user_message}. Answer the previous request using the provided context."
+        )
+
+    def _last_user_message(self, history: list[ChatMessage]) -> str | None:
+        for message in reversed(history):
+            if message.role == "user" and message.content.strip():
+                return message.content
+        return None
 
     def _load_documents(self, data_dir: Path) -> list[Document]:
         docs: list[Document] = []
@@ -194,8 +245,7 @@ class RagService:
         context_blocks = []
         total_chars = 0
         for index, doc in enumerate(relevant_docs, start=1):
-            source = doc.metadata.get("source", "unknown")
-            block = f"[{index}] Source: {source}\n{doc.page_content}"
+            block = f"Context section {index}:\n{doc.page_content}"
             if total_chars + len(block) > self.settings.max_context_chars:
                 break
             context_blocks.append(block)

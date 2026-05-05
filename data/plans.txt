@@ -1,0 +1,359 @@
+Bealiv Store Plans
+==================
+
+This document contains demo plan information from the Bealiv store plans page.
+The available plan categories are prepaid, postpaid, add-on plans, senior
+postpaid, roaming, broadband, and global.
+
+Important notes
+---------------
+
+- The store page shows a buy, buy now, or sign up action for each plan, but this
+  chatbot MVP does not process purchases.
+- Some values include an asterisk, such as unlimited* or data amounts like
+  50GB*. The screenshots do not include the footnote text, so the assistant
+  should not invent restrictions or terms for those asterisks.
+- All costs are shown in USD.
+
+Prepaid plans
+-------------
+
+freedom5
+- Duration: 1 day.
+- Data: 2GB.
+- Bonus data: unlimited WhatsApp messaging.
+- Minutes: 30.
+- Calls to US/Canada: 30.
+- Text: 30.
+- Text to US/Canada: 30.
+- MMS: 0.
+- Cost: 5 USD.
+
+freedom8
+- Duration: 7 days.
+- Data: 1GB.
+- Bonus data: unlimited WhatsApp messaging.
+- Minutes: unlimited.
+- Calls to US/Canada: 50.
+- Text: unlimited.
+- Text to US/Canada: 50.
+- MMS: 15.
+- Cost: 8 USD.
+
+freedom15
+- Duration: 7 days.
+- Data: 3GB.
+- Bonus data: unlimited WhatsApp messaging.
+- Minutes: unlimited.
+- Calls to US/Canada: 100.
+- Text: unlimited.
+- Text to US/Canada: 100.
+- MMS: 20.
+- Cost: 15 USD.
+
+freedom45
+- Duration: 7 days.
+- Data: unlimited.
+- Bonus data: 5GB WhatsApp full.
+- Minutes: unlimited.
+- Calls to US/Canada: 900.
+- Text: unlimited.
+- Text to US/Canada: 900.
+- MMS: 30.
+- Cost: 45 USD.
+
+liberty40
+- Duration: 30 days.
+- Data: 5GB.
+- Bonus data: unlimited WhatsApp messaging.
+- Minutes: unlimited.
+- Calls to US/Canada: 330.
+- Text: unlimited.
+- Text to US/Canada: 330.
+- MMS: 40.
+- Cost: 40 USD.
+
+liberty70
+- Duration: 30 days.
+- Data: 14GB.
+- Bonus data: unlimited WhatsApp messaging.
+- Minutes: unlimited.
+- Calls to US/Canada: 600.
+- Text: unlimited.
+- Text to US/Canada: 600.
+- MMS: 60.
+- Cost: 70 USD.
+
+liberty120
+- Duration: 30 days.
+- Data: unlimited.
+- Bonus data: 5GB WhatsApp full.
+- Minutes: unlimited.
+- Calls to US/Canada: 900.
+- Text to US/Canada: 900.
+- MMS: 80.
+- Cost: 120 USD.
+
+Postpaid plans
+--------------
+
+liberty more
+- Duration: 30 days.
+- Data: 12GB.
+- Minutes: 700.
+- Text: 700.
+- Roam free: N/A.
+- Cost: 59.99 USD.
+
+liberty prime
+- Duration: 30 days.
+- Data: 15GB.
+- Minutes: 800.
+- Text: 800.
+- Roam free: yes.
+- Cost: 74.99 USD.
+
+liberty premium
+- Duration: 30 days.
+- Data: 20GB.
+- Minutes: 1200.
+- Text: 1200.
+- Roam free: yes.
+- Cost: 99.99 USD.
+
+liberty elite
+- Duration: 30 days.
+- Data: unlimited.
+- Minutes: unlimited.
+- Text: unlimited.
+- Roam free: yes.
+- Cost: 149.99 USD.
+
+Add-on plans
+------------
+
+freedom data 1
+- Details: 1GB.
+- Type: prepaid.
+- Cost: 5 USD.
+
+freedom data 2
+- Details: 2GB.
+- Type: prepaid.
+- Cost: 10 USD.
+
+freedom data 3
+- Details: 3GB.
+- Type: prepaid.
+- Cost: 16 USD.
+
+freedom data 10
+- Details: 10GB.
+- Type: prepaid.
+- Cost: 31 USD.
+
+liberty data 1
+- Details: 1GB.
+- Type: prepaid.
+- Cost: 5 USD.
+
+liberty data 2
+- Details: 2GB.
+- Type: prepaid.
+- Cost: 10 USD.
+
+liberty data 3
+- Details: 3GB.
+- Type: prepaid.
+- Cost: 16 USD.
+
+liberty data 10
+- Details: 10GB.
+- Type: prepaid.
+- Cost: 31 USD.
+
+freedom talk 100
+- Details: 100 talk minutes.
+- Type: prepaid.
+- Cost: 5 USD.
+
+liberty talk 100
+- Details: 100 talk minutes.
+- Type: prepaid.
+- Cost: 5 USD.
+
+freedom text 100
+- Details: 100 text.
+- Type: prepaid.
+- Cost: 5 USD.
+
+liberty text 100
+- Details: 100 text.
+- Type: prepaid.
+- Cost: 5 USD.
+
+Senior postpaid plans
+---------------------
+
+liberty more 24m Sr
+- Duration: 30 days.
+- Data: 12GB.
+- Minutes: 700.
+- Text: 700.
+- Roam free: N/A.
+- Cost: 38.99 USD.
+
+liberty prime 24m Sr
+- Duration: 30 days.
+- Data: 15GB.
+- Minutes: 800.
+- Text: 800.
+- Roam free: yes.
+- Cost: 52.59 USD.
+
+liberty premium 24m Sr
+- Duration: 30 days.
+- Data: 20GB.
+- Minutes: 1200.
+- Text: 1200.
+- Roam free: yes.
+- Cost: 69.99 USD.
+
+liberty elite 24m Sr
+- Duration: 30 days.
+- Data: unlimited.
+- Minutes: unlimited.
+- Text: unlimited.
+- Roam free: yes.
+- Cost: 104.99 USD.
+
+Roaming plans
+-------------
+
+roam20
+- Duration: 7 days.
+- Data: 0.25GB.
+- Type: prepaid.
+- Cost: 20 USD.
+
+roam30
+- Duration: 7 days.
+- Data: 0.5GB.
+- Type: prepaid.
+- Cost: 30 USD.
+
+roam50
+- Duration: 14 days.
+- Data: 1GB.
+- Type: prepaid.
+- Cost: 50 USD.
+
+travel20
+- Duration: 7 days.
+- Data: 0.25GB.
+- Type: postpaid.
+- Cost: 18 USD.
+
+travel30
+- Duration: 7 days.
+- Data: 0.5GB.
+- Type: postpaid.
+- Cost: 27 USD.
+
+travel50
+- Duration: 14 days.
+- Data: 1GB.
+- Type: postpaid.
+- Cost: 45 USD.
+
+roameasy carib
+- Duration: 7 days.
+- Data: 1.5GB.
+- Type: prepaid.
+- Cost: 25 USD.
+
+roameasy usa & can
+- Duration: 7 days.
+- Data: 2GB.
+- Type: prepaid.
+- Cost: 25 USD.
+
+roameasy europe
+- Duration: 7 days.
+- Data: 1GB.
+- Type: prepaid.
+- Cost: 30 USD.
+
+Broadband plans
+---------------
+
+mifi75
+- Duration: 30 days.
+- Data: 50GB.
+- Type: prepaid.
+- Cost: 75 USD.
+
+mifi90
+- Duration: 30 days.
+- Data: 125GB.
+- Type: prepaid.
+- Cost: 90 USD.
+
+mifi140
+- Duration: 30 days.
+- Data: 200GB.
+- Type: prepaid.
+- Cost: 140 USD.
+
+tab75
+- Duration: 30 days.
+- Data: 50GB.
+- Type: prepaid.
+- Cost: 75 USD.
+
+tab90
+- Duration: 30 days.
+- Data: 125GB.
+- Type: prepaid.
+- Cost: 90 USD.
+
+tab140
+- Duration: 30 days.
+- Data: 200GB.
+- Type: prepaid.
+- Cost: 140 USD.
+
+Infinite500
+- Duration: 30 days.
+- Data: 500GB.
+- Type: postpaid.
+- Cost: 99 USD.
+
+Infinite1000
+- Duration: 30 days.
+- Data: 1000GB.
+- Type: postpaid.
+- Cost: 159 USD.
+
+Global plans
+------------
+
+liberty global Haiti
+- Minutes: 30.
+- Type: prepaid.
+- Cost: 10 USD.
+
+liberty global Caribbean
+- Minutes: 50.
+- Type: prepaid.
+- Cost: 21 USD.
+
+liberty global China
+- Minutes: 250.
+- Type: prepaid.
+- Cost: 21 USD.
+
+liberty global Europe
+- Minutes: 400.
+- Type: prepaid.
+- Cost: 21 USD.
