@@ -31,6 +31,7 @@ app.mount("/static", StaticFiles(directory="app/static"), name="static")
 
 class ChatRequest(BaseModel):
     message: str = Field(..., min_length=1, max_length=4000)
+    session_id: str = Field(default="default", min_length=1, max_length=100)
 
 
 class ChatResponse(BaseModel):
@@ -57,8 +58,10 @@ def chat(request: ChatRequest) -> ChatResponse:
     if not message:
         raise HTTPException(status_code=400, detail="Message cannot be empty.")
 
+    history_key = f"{settings.user_id}:{request.session_id.strip() or 'default'}"
+
     try:
-        history = memory.get_history(settings.user_id)
+        history = memory.get_history(history_key)
         answer = rag_service.answer(message, history)
     except RagInitializationError as exc:
         raise HTTPException(status_code=503, detail=str(exc)) from exc
@@ -82,5 +85,5 @@ def chat(request: ChatRequest) -> ChatResponse:
     if not answer:
         answer = NO_CONTEXT_ANSWER
 
-    memory.add_exchange(settings.user_id, message, answer)
+    memory.add_exchange(history_key, message, answer)
     return ChatResponse(answer=answer)
