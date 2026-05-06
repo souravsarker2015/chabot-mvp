@@ -7,6 +7,7 @@
 
 body {
   background: #f1f5f9;
+  height: 100dvh;
 }
 
 body.dark {
@@ -17,6 +18,18 @@ body.dark {
 
 * {
   box-sizing: border-box;
+}
+
+.app-shell {
+  height: 100dvh;
+}
+
+body.sidebar-open #sidebar {
+  transform: translateX(0);
+}
+
+body.sidebar-open #sidebar-overlay {
+  display: block;
 }
 
 .chat-message {
@@ -164,6 +177,8 @@ body.dark .chat-message.assistant .chat-bubble {
 }
 
 body.dark .theme-toggle,
+body.dark #sidebar-open-button,
+body.dark #sidebar-close-button,
 body.dark #mobile-new-chat-button,
 body.dark #message-input {
   border-color: #334155;
@@ -198,4 +213,17 @@ body.dark .history-item.active {
 
 body.dark .history-item.active .history-title {
   color: #2dd4bf;
+}
+
+@media (max-width: 640px) {
+  .chat-message {
+    max-width: 100%;
+    margin-bottom: 14px;
+  }
+
+  .chat-bubble {
+    max-width: 92%;
+    padding: 12px 13px;
+    font-size: 0.95rem;
+  }
 }

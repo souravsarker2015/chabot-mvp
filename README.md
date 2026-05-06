@@ -54,13 +54,13 @@ docker exec -it chatbot-mvp-ollama ollama pull llama3.2:3b
 docker exec -it chatbot-mvp-ollama ollama pull nomic-embed-text
 ```
 
-Optional higher-quality but slower chat model:
+Optional alternative chat models:
 
 ```bash
 docker exec -it chatbot-mvp-ollama ollama pull llama3.1
 ```
 
-To use it, set `CHAT_MODEL=llama3.1` in your environment and restart the app.
+To use another model, set `CHAT_MODEL` in your environment and restart the app.
 
 Open the app:
 
@@ -115,9 +115,8 @@ the model is already loaded. This MVP keeps the Ollama model warm for 10 minutes
 limits generated answers to 512 tokens, retrieves 4 chunks by default, and caps
 the context sent to the model.
 
-The default model is `llama3.2:3b` because it is faster for local MVP use than
-`llama3.1`. If you prefer stronger answers and can accept slower latency, switch
-`CHAT_MODEL` to `llama3.1`.
+The default model is `llama3.2:3b` because it gives a good balance of local
+speed and answer quality. `llama3.1` can be stronger but slower.
 
 Useful tuning options in `.env.example`:
 

@@ -12,6 +12,9 @@ const newChatButton = document.querySelector("#new-chat-button");
 const mobileNewChatButton = document.querySelector("#mobile-new-chat-button");
 const clearHistoryButton = document.querySelector("#clear-history-button");
 const themeToggle = document.querySelector("#theme-toggle");
+const sidebarOpenButton = document.querySelector("#sidebar-open-button");
+const sidebarCloseButton = document.querySelector("#sidebar-close-button");
+const sidebarOverlay = document.querySelector("#sidebar-overlay");
 
 let sessions = loadSessions();
 let activeSessionId = sessions[0]?.id || createSession().id;
@@ -67,6 +70,14 @@ function applyTheme(theme) {
     themeToggle.textContent = isDark ? "☀" : "☾";
     themeToggle.setAttribute("aria-label", isDark ? "Switch to light theme" : "Switch to dark theme");
   }
+}
+
+function openSidebar() {
+  document.body.classList.add("sidebar-open");
+}
+
+function closeSidebar() {
+  document.body.classList.remove("sidebar-open");
 }
 
 function titleFromMessage(message) {
@@ -207,6 +218,7 @@ function startNewChat() {
   activeSessionId = createSession().id;
   renderHistory();
   renderMessages();
+  closeSidebar();
   input.focus();
 }
 
@@ -214,6 +226,7 @@ function activateSession(sessionId) {
   activeSessionId = sessionId;
   renderHistory();
   renderMessages();
+  closeSidebar();
   input.focus();
 }
 
@@ -267,6 +280,16 @@ clearHistoryButton?.addEventListener("click", () => {
 
 themeToggle?.addEventListener("click", () => {
   applyTheme(currentTheme === "dark" ? "light" : "dark");
+});
+
+sidebarOpenButton?.addEventListener("click", openSidebar);
+sidebarCloseButton?.addEventListener("click", closeSidebar);
+sidebarOverlay?.addEventListener("click", closeSidebar);
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    closeSidebar();
+  }
 });
 
 document.querySelectorAll(".suggestion").forEach((button) => {
