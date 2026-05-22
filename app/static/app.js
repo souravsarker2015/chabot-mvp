@@ -18,7 +18,23 @@ const sidebarOverlay = document.querySelector("#sidebar-overlay");
 
 let sessions = loadSessions();
 let activeSessionId = sessions[0]?.id || createSession().id;
-let currentTheme = localStorage.getItem("bealiv-rag-theme") || "light";
+let currentTheme = loadTheme();
+
+function loadTheme() {
+  try {
+    return localStorage.getItem("bealiv-rag-theme") || "light";
+  } catch {
+    return "light";
+  }
+}
+
+function createId() {
+  if (window.crypto?.randomUUID) {
+    return window.crypto.randomUUID();
+  }
+
+  return `session-${Date.now()}-${Math.random().toString(16).slice(2)}`;
+}
 
 function loadSessions() {
   try {
@@ -30,12 +46,16 @@ function loadSessions() {
 }
 
 function saveSessions() {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(sessions));
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(sessions));
+  } catch {
+    // The chat still works if storage is unavailable; history just will not persist.
+  }
 }
 
 function createSession() {
   const session = {
-    id: crypto.randomUUID(),
+    id: createId(),
     title: "New conversation",
     createdAt: new Date().toISOString(),
     updatedAt: new Date().toISOString(),
@@ -63,7 +83,11 @@ function setStatus(text, mode = "ready") {
 function applyTheme(theme) {
   currentTheme = theme === "dark" ? "dark" : "light";
   document.body.classList.toggle("dark", currentTheme === "dark");
-  localStorage.setItem("bealiv-rag-theme", currentTheme);
+  try {
+    localStorage.setItem("bealiv-rag-theme", currentTheme);
+  } catch {
+    // Ignore storage errors; the active theme can still apply for this page load.
+  }
 
   if (themeToggle) {
     const isDark = currentTheme === "dark";
