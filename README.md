@@ -41,6 +41,13 @@ chatbot-mvp/
 
 ## Run Locally
 
+Clone the project:
+
+```bash
+git clone https://github.com/souravsarker2015/chabot-mvp.git
+cd chabot-mvp
+```
+
 Start the services:
 
 ```bash
