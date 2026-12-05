@@ -12,7 +12,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from app.config import Settings
 from app.memory import ChatMessage
 
-
+# system prompt here
 SYSTEM_PROMPT = (
     "You are a helpful assistant. Answer using only the provided context when possible. "
     "If the answer is not in the context, say you do not know based on the provided documents. "
